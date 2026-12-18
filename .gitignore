@@ -1,0 +1,20 @@
+# Python bytecode and local environments
+__pycache__/
+*.py[cod]
+.venv/
+.venv-site/
+venv/
+env/
+.env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local full Chicago Taxi export (the 50k sample stays trackable)
+/data/chicago_taxi_trips_full.csv
+/data/chicago_taxi_trips_full.json
+/data/*.part
+
+# OS files
+.DS_Store
+Thumbs.db
